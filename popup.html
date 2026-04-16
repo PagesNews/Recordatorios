@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>UNAD HELPER</title>
+<style>
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: 320px;
+    background: #0f172a;
+    color: white;
+    padding: 10px;
+}
+button {
+    width: 100%;
+    margin: 5px 0;
+    padding: 8px;
+    cursor: pointer;
+}
+.tarea {
+    background: #1e293b;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 6px;
+    position: relative;
+}
+.notas-icon {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.notas-icon:hover::after {
+    content: "Notas";
+    position: absolute;
+    top: -20px;
+    right: 0;
+    background: #333;
+    color: white;
+    padding: 2px 5px;
+    border-radius: 3px;
+    font-size: 12px;
+    white-space: nowrap;
+}
+</style>
+</head>
+
+<body>
+
+<h3 style="text-align: center;">📚 UNAD</h3>
+
+<hr>
+
+<h4>📅 Calendario</h4>
+<input type="date" id="fecha">
+<input type="text" id="nombre" placeholder="Clase o tarea">
+<button id="guardar">Agregar</button>
+
+<div id="calendario"></div>
+
+<script src="popup.js"></script>
+</body>
+</html>

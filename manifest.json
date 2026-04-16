@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "UNAD HELPER",
+  "version": "4.0",
+  "description": "Calendario de recordatorios UNAD",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": ["*://*.unad.edu.co/*"],
+  "content_scripts": [
+    {
+      "matches": ["*://*.unad.edu.co/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
